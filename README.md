@@ -4,9 +4,6 @@
 
 ![Status](https://img.shields.io/badge/status-active%20development-blue) ![License](https://img.shields.io/badge/license-MIT-green) ![Focus](https://img.shields.io/badge/domain-EDA%20%7C%20VLSI%20%7C%20Computer%20Architecture-orange)
 
-> **Suggested GitHub Repo:** `silicastack` (`github.com/<your-username>/silicastack`)\
-> **One-line GitHub Description:** *End-to-end educational EDA workspace connecting wafer fabrication physics to digital logic, microarchitecture, and software execution.*
-
 ---
 
 ## Vision
